@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BMICalculator.BMIResault"
+             Title="BMIResault"
+             NavigationPage.HasNavigationBar="False">
+
+    <VerticalStackLayout Spacing="50" Margin="20">
+        <Label 
+            Text="Your Summery"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" 
+            FontSize="30"
+            FontAttributes="Bold"
+            TextColor="BlueViolet"/>
+        <Border StrokeShape="RoundRectangle 20" HorizontalOptions="Center"  Padding="70">
+            <VerticalStackLayout Spacing="10">
+                <Label Text="Your BMI is" FontSize="30" HorizontalOptions="Center"/>
+                <Label Text="Your BMI is" FontSize="30" x:Name="BMILabel" HorizontalOptions="Center"/>
+                <Label Text="Your BMI is" FontSize="20" x:Name="BMIstateText" HorizontalOptions="Center"
+                       TextColor="Gray"/>
+
+            </VerticalStackLayout>
+        </Border>
+
+        <Image Source="icons8_bmi_512px_1.png" HeightRequest="256" x:Name="ImgState"/>
+    </VerticalStackLayout>
+</ContentPage>
